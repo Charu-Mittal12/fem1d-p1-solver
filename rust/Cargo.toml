@@ -1,0 +1,11 @@
+[package]
+name = "fem1d"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+# Deliberately no external linear-algebra crates: the assignment asks
+# for the assembly (and, in spirit, the surrounding solve) to be
+# implemented by hand rather than delegated to a library.
